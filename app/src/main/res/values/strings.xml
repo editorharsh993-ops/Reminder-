@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">DAYORA</string>
+    <string name="nav_home">Home</string>
+    <string name="nav_calendar">Calendar</string>
+    <string name="nav_reminders">All Reminders</string>
+    <string name="nav_settings">Settings</string>
+    <string name="quick_add_reminder">Quick Add Reminder</string>
+    <string name="action_mark_done">Mark Done</string>
+    <string name="action_snooze_options">Snooze…</string>
+    <string name="channel_standard_name">Standard Reminders</string>
+    <string name="channel_standard_desc">Gentle daily notifications for low and medium priority reminders.</string>
+    <string name="channel_urgent_name">Urgent Reminders</string>
+    <string name="channel_urgent_desc">Prominent notifications for high priority reminders.</string>
+    <string name="snooze_picker_title">Snooze Reminder</string>
+    <string name="snooze_5_min">5 minutes</string>
+    <string name="snooze_10_min">10 minutes</string>
+    <string name="snooze_30_min">30 minutes</string>
+    <string name="cancel">Cancel</string>
+</resources>

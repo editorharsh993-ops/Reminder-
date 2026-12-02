@@ -1,0 +1,6 @@
+{
+  "name": "DAYORA",
+  "description": "Offline-first daily reminder and calendar planner with exact local alarms, recurring schedules, categories, and JSON backup.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
